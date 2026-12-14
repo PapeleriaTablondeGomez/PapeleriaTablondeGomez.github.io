@@ -615,3 +615,14 @@ img[data-f]:not([src]){opacity:0}
 .cat-tuto-btn{text-align:left;padding:10px 12px;border-radius:12px;border:1px solid #eadfce;background:#fff;cursor:pointer;font:inherit;white-space:normal}
 .cat-tuto-btn b{display:block}
 .cat-tuto-btn span{display:block;margin-top:2px;font-size:.82rem;color:#5c5346}
+#publicoGate{position:fixed;top:0;right:0;bottom:0;left:0;width:100%;height:100%;height:100dvh;z-index:10000;display:flex;align-items:center;justify-content:center;padding:18px;margin:0;box-sizing:border-box;overflow:auto;background:linear-gradient(165deg,#fff8f3 0%,#ffe4ef 46%,#e3f2fd 100%);-webkit-overflow-scrolling:touch}
+#publicoGate.hidden{display:none!important}
+#publicoGate .publico-gate-card{width:100%;max-width:440px;background:#fffdfb;border-radius:28px;padding:28px 16px 16px;text-align:center;box-shadow:0 18px 50px rgba(80,30,50,.22);box-sizing:border-box}
+#publicoGate .publico-gate-kicker{margin:0 0 8px;letter-spacing:.14em;text-transform:uppercase;font-size:.72rem;font-weight:800;color:#c2185b}
+#publicoGate h2{margin:0;font-size:1.7rem;line-height:1.15;color:#3e2723}
+#publicoGate .publico-gate-ops{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+#publicoGate .publico-op{-webkit-appearance:none;appearance:none;border:0;border-radius:22px;min-height:108px;padding:14px 8px;cursor:pointer;color:#fff;font-weight:800;font-size:1.2rem;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 22px rgba(0,0,0,.16);touch-action:manipulation}
+#publicoGate .publico-op--fem{background:#e91e63}
+#publicoGate .publico-op--mas{background:#1565c0}
+#publicoGate .publico-op:active{transform:scale(.97)}
+@media(max-width:520px){#publicoGate .publico-gate-ops{grid-template-columns:1fr}#publicoGate h2{font-size:1.45rem}#publicoGate .publico-op{min-height:84px}}
